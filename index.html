@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张文竹 - 个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            padding: 30px 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .resume {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        .title {
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .section {
+            margin-bottom: 28px;
+        }
+        .section h2 {
+            font-size: 20px;
+            color: #3498db;
+            margin-bottom: 12px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+        .info-item {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        .info-item span {
+            font-weight: bold;
+            width: 80px;
+            display: inline-block;
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        table th {
+            background-color: #f0f7ff;
+            color: #2c3e50;
+        }
+        .project-item {
+            margin-bottom: 18px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #eee;
+        }
+        .project-item:last-child {
+            border-bottom: none;
+        }
+        .project-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #2c3e50;
+            margin-bottom: 6px;
+        }
+        .project-time {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 6px;
+        }
+        li {
+            margin-bottom: 5px;
+            font-size: 15px;
+        }
+        .self-evaluate {
+            font-size: 15px;
+            text-align: justify;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="title">个人简历</div>
+
+        <!-- 基本信息 -->
+        <div class="section">
+            <h2>一、基本信息</h2>
+            <div class="info-item"><span>姓名</span>：张文竹</div>
+            <div class="info-item"><span>性别</span>：女</div>
+            <div class="info-item"><span>年龄</span>：22</div>
+            <div class="info-item"><span>电话</span>：17604028303</div>
+            <div class="info-item"><span>邮箱</span>：2524802718@qq.com</div>
+            <div class="info-item"><span>求职意向</span>：全栈开发工程师 / AI应用开发工程师 / 前端开发工程师</div>
+        </div>
+
+        <!-- 教育背景 -->
+        <div class="section">
+            <h2>二、教育背景</h2>
+            <div class="info-item"><span>学校</span>：大连东软信息学院</div>
+            <div class="info-item"><span>专业</span>：计算机科学与技术（本科）</div>
+            <div class="info-item"><span>时间</span>：2023.09 - 2027.06</div>
+            <div class="info-item"><span>GPA</span>：3.6/4.0，专业排名前15%</div>
+            <div class="info-item"><span>核心课程</span>：数据结构、Java/Python/C语言、数据库、计算机网络、OpenHarmony开发、互联网应用开发技术、高级网页设计、Web架构</div>
+            <div class="info-item"><span>荣誉</span>：校级二等奖学金、三等奖学金、优秀学生干部、创新创业先进个人</div>
+        </div>
+
+        <!-- 专业技能 -->
+        <div class="section">
+            <h2>三、专业技能</h2>
+            <table>
+                <tr>
+                    <th>分类</th>
+                    <th>技术栈</th>
+                </tr>
+                <tr>
+                    <td>前端</td>
+                    <td>HTML5/CSS3/JavaScript/TypeScript/ES6、Vue3 + Pinia + ElementPlus/Vant、React、Electron、Uniapp、Nuxt、数据大屏、ECharts/DataV/G6/D3.js/Three.js/Mermaid/SVG/Canvas、Mock（json-server）</td>
+                </tr>
+                <tr>
+                    <td>AI与知识库</td>
+                    <td>CodeBuddy、Trae、Claude Code、Skill、MCP；LangChain、RAG知识库开发、AI原型设计</td>
+                </tr>
+                <tr>
+                    <td>后端框架</td>
+                    <td>Spring Boot、MyBatis/MyBatis-Plus、Koa2、Express、REST API</td>
+                </tr>
+                <tr>
+                    <td>数据库与工具</td>
+                    <td>MySQL、Redis、MySQL Workbench</td>
+                </tr>
+                <tr>
+                    <td>移动端</td>
+                    <td>OpenHarmony（ArkTS）、Android（Java）</td>
+                </tr>
+                <tr>
+                    <td>工程化</td>
+                    <td>Git、Docker、错误调试、全栈部署</td>
+                </tr>
+            </table>
+            <p style="margin-top:10px;font-size:14px;">软实力：学习能力强，快速掌握前沿技术，熟练使用AI工具提升开发效率。</p>
+        </div>
+
+        <!-- 项目经历 -->
+        <div class="section">
+            <h2>四、项目经历（精选4项）</h2>
+
+            <div class="project-item">
+                <div class="project-title">1. 智能知识库问答助手（AI + 全栈）</div>
+                <div class="project-time">2024.09 - 至今 | LangChain + Koa2 + MySQL + Redis + Vue3 + G6/Three.js</div>
+                <ul>
+                    <li>基于LangChain搭建RAG知识库，支持文档上传、切片、向量检索与大模型问答</li>
+                    <li>后端Koa2提供API，Redis缓存高频问答；前端Vue3实现交互界面</li>
+                    <li>G6绘制知识图谱，Three.js构建3D节点关系图，提升可视化体验</li>
+                    <li>使用json-server模拟API，加速前后端联调</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">2. 智慧校园数据大屏系统（全栈 + 可视化）</div>
+                <div class="project-time">2024.07 - 2024.10 | Spring Boot + MyBatis-Plus + MySQL + Redis + Vue3 + ECharts/DataV/G6/D3</div>
+                <ul>
+                    <li>后端开发数据API，Redis缓存热点数据，MySQL进行数据存储</li>
+                    <li>搭建数据大屏，实现实时人流量、设备拓扑、关系网络等可视化展示</li>
+                    <li>使用json-server模拟设备数据源，支持前期快速开发</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">3. 京东电商网站仿制 + 小程序版（前端 + 小程序）</div>
+                <div class="project-time">2024.02 - 2024.04 | Vue3 + Pinia + TS + ElementPlus/Vant + Uniapp + Nuxt + Canvas/SVG</div>
+                <ul>
+                    <li>PC/移动端页面仿制，Uniapp跨端开发微信小程序，代码复用率高</li>
+                    <li>Canvas绘制商品热度雷达图，SVG实现动画进度条</li>
+                    <li>独立使用json-server搭建Mock接口，完成全流程模拟</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-title">4. OpenHarmony智能备忘录（鸿蒙 + ArkTS）</div>
+                <div class="project-time">2024.03 - 2024.06 | OpenHarmony + ArkTS + Canvas + DevEco Studio</div>
+                <ul>
+                    <li>ArkTS声明式开发，实现备忘录增删改查、标签、提醒等功能</li>
+                    <li>集成Canvas手写涂鸦，支持笔记手绘示意图</li>
+                    <li>获课程优秀设计奖</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 实践成果 -->
+        <div class="section">
+            <h2>五、其他实践与成果</h2>
+            <ul>
+                <li>班级学习委员：组织编程小组，班级专业通过率提升至98%</li>
+                <li>SOVO创业中心成员：参与项目孵化，组织AI编程讲座</li>
+                <li>个人开源：GitHub维护“AI-tools”仓库，提供LangChain、json-server等模板</li>
+                <li>持续学习：每周跟进AI工程化、前端可视化、全栈最佳实践</li>
+            </ul>
+        </div>
+
+        <!-- 自我评价 -->
+        <div class="section">
+            <h2>六、自我评价</h2>
+            <p class="self-evaluate">
+                科班出身，具备扎实全栈开发能力与技术热情。前端熟练Vue/React/Uniapp，擅长数据大屏与可视化；AI方向可基于LangChain快速搭建RAG知识库；后端掌握Spring Boot、Koa2、Redis等。学习能力极强，乐于探索前沿技术并落地，善于协作与调试，致力于成为懂业务、能落地的全栈+AI工程师。
+            </p>
+        </div>
+
+        <!-- 附件 -->
+        <div class="section">
+            <h2>七、作品链接</h2>
+            <div class="info-item">GitHub：<a href="https://github.com/xxx" target="_blank">https://github.com/xxx</a></div>
+            <div class="info-item">鸿蒙备忘录演示视频 / 数据大屏在线Demo（可补充）</div>
+        </div>
+    </div>
+</body>
+</html>
